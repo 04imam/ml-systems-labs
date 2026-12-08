@@ -1,0 +1,66 @@
+{
+    "cpu": "Intel Core i7-13700H",
+    "physical_cores": 14,
+    "logical_processors": 20,
+    "batch_size": 1,
+    "warmup": 10,
+    "repetitions": 100,
+    "best_thread_count": 4,
+    "measurements": [
+        {
+            "threads": 1,
+            "mean_latency_ms": 1.8064039995078929,
+            "p50_ms": 1.7948499880731106,
+            "p95_ms": 2.090839995071292,
+            "p99_ms": 2.283384990587366,
+            "throughput_samples_per_second": 553.5860196680386,
+            "actual_speedup": 1.0,
+            "ideal_speedup": 1,
+            "efficiency_percent": 100.0
+        },
+        {
+            "threads": 2,
+            "mean_latency_ms": 1.6357110004173592,
+            "p50_ms": 1.633200008654967,
+            "p95_ms": 1.791890010645147,
+            "p99_ms": 2.1650669947848686,
+            "throughput_samples_per_second": 611.3549396836271,
+            "actual_speedup": 1.1043540081634107,
+            "ideal_speedup": 2,
+            "efficiency_percent": 55.217700408170536
+        },
+        {
+            "threads": 4,
+            "mean_latency_ms": 1.088118001644034,
+            "p50_ms": 1.0655999940354377,
+            "p95_ms": 1.3969400126370601,
+            "p99_ms": 1.6057420230936323,
+            "throughput_samples_per_second": 919.0179727649972,
+            "actual_speedup": 1.6601177416223267,
+            "ideal_speedup": 4,
+            "efficiency_percent": 41.50294354055817
+        },
+        {
+            "threads": 8,
+            "mean_latency_ms": 1.174799999280367,
+            "p50_ms": 1.0929499985650182,
+            "p95_ms": 1.7730899911839513,
+            "p99_ms": 1.9032249922747728,
+            "throughput_samples_per_second": 851.2087168986703,
+            "actual_speedup": 1.5376268306217398,
+            "ideal_speedup": 8,
+            "efficiency_percent": 19.220335382771747
+        },
+        {
+            "threads": 20,
+            "mean_latency_ms": 1.7831329992623068,
+            "p50_ms": 1.8382999987807125,
+            "p95_ms": 2.2253799994359724,
+            "p99_ms": 2.32336899265647,
+            "throughput_samples_per_second": 560.8106632616334,
+            "actual_speedup": 1.0130506250824889,
+            "ideal_speedup": 20,
+            "efficiency_percent": 5.065253125412444
+        }
+    ]
+}

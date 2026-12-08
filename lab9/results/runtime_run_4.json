@@ -1,0 +1,26 @@
+{
+    "protocol": {
+        "device": "CPU",
+        "threads": 4,
+        "warmup": 10,
+        "repetitions": 100,
+        "seed": 42
+    },
+    "pytorch": {
+        "mean_ms": 1.339243998809252,
+        "p50_ms": 1.0921500070253387,
+        "p95_ms": 1.9920800172258166,
+        "p99_ms": 2.148390982183629,
+        "std_ms": 0.39300601738097174
+    },
+    "onnxruntime": {
+        "mean_ms": 0.3568279987666756,
+        "p50_ms": 0.3578999894671142,
+        "p95_ms": 0.4113699877052568,
+        "p99_ms": 0.5062370127416216,
+        "std_ms": 0.044230362022454686
+    },
+    "difference_mean_ms": 0.9824160000425763,
+    "speedup_onnx_vs_pytorch": 3.753192023714942,
+    "within_run_to_run_variation": false
+}

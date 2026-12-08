@@ -1,0 +1,16 @@
+{
+    "threads": 4,
+    "training_subset_samples": 2048,
+    "inference_subset_samples": 1000,
+    "training_time_seconds": 2.647526499989908,
+    "training_mean_loss": 1.4405254814773798,
+    "training_emissions_kg_co2eq": 7.091258889141533e-06,
+    "inference_time_seconds": 2.4335507999930996,
+    "inference_accuracy_percent": 90.1,
+    "inference_emissions_kg_co2eq": 7.035679842928893e-06,
+    "notes": [
+        "CodeCarbon provides software-based estimates, not direct meter measurements.",
+        "Results depend on regional electricity carbon intensity, hardware detection, and background system activity.",
+        "A reduced dataset subset was used to keep runtime practical for the lab."
+    ]
+}

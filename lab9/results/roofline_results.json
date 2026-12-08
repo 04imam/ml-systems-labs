@@ -1,0 +1,78 @@
+{
+    "cpu": "Intel Core i7-13700H",
+    "threads": 4,
+    "dtype": "FP32",
+    "warmup": 10,
+    "repetitions": 100,
+    "elementwise_elements": 16000000,
+    "memory_bandwidth_gbs": 15.195641510012917,
+    "theoretical_peak_gflops": 640.0,
+    "measured_peak_gflops": 71.50101523611396,
+    "empirical_ridge_point": 4.705363389166528,
+    "theoretical_ridge_point": 42.11734000030749,
+    "peak_assumptions": "Four P-cores at 5 GHz, 32 FP32 FLOPs per cycle",
+    "classification_method": "Arithmetic intensity relative to empirical ridge point",
+    "source": "https://www.intel.com/content/www/us/en/products/sku/232128/intel-core-i713700h-processor-24m-cache-up-to-5-00-ghz/specifications.html",
+    "measurements": [
+        {
+            "workload": "matmul_128",
+            "matrix_size": 128,
+            "mean_time_ms": 0.09480200067628175,
+            "gflops": 44.24277937258092,
+            "arithmetic_intensity": 21.333333333333332,
+            "classification": "Compute-bound region",
+            "empirical_roof_gflops": 71.50101523611396,
+            "theoretical_peak_percent": 6.9129342769657685
+        },
+        {
+            "workload": "matmul_256",
+            "matrix_size": 256,
+            "mean_time_ms": 0.5872250001993962,
+            "gflops": 57.14067348734534,
+            "arithmetic_intensity": 42.666666666666664,
+            "classification": "Compute-bound region",
+            "empirical_roof_gflops": 71.50101523611396,
+            "theoretical_peak_percent": 8.92823023239771
+        },
+        {
+            "workload": "matmul_512",
+            "matrix_size": 512,
+            "mean_time_ms": 4.526297000993509,
+            "gflops": 59.3057538957517,
+            "arithmetic_intensity": 85.33333333333333,
+            "classification": "Compute-bound region",
+            "empirical_roof_gflops": 71.50101523611396,
+            "theoretical_peak_percent": 9.266524046211202
+        },
+        {
+            "workload": "matmul_1024",
+            "matrix_size": 1024,
+            "mean_time_ms": 30.360457999340724,
+            "gflops": 70.7329134509971,
+            "arithmetic_intensity": 170.66666666666666,
+            "classification": "Compute-bound region",
+            "empirical_roof_gflops": 71.50101523611396,
+            "theoretical_peak_percent": 11.052017726718297
+        },
+        {
+            "workload": "matmul_2048",
+            "matrix_size": 2048,
+            "mean_time_ms": 240.27447900240077,
+            "gflops": 71.50101523611396,
+            "arithmetic_intensity": 341.3333333333333,
+            "classification": "Compute-bound region",
+            "empirical_roof_gflops": 71.50101523611396,
+            "theoretical_peak_percent": 11.172033630642805
+        },
+        {
+            "workload": "elementwise_add",
+            "matrix_size": 0,
+            "mean_time_ms": 12.63520200009225,
+            "gflops": 1.266303459167743,
+            "arithmetic_intensity": 0.08333333333333333,
+            "classification": "Memory-bound region",
+            "empirical_roof_gflops": 1.2663034591677431,
+            "theoretical_peak_percent": 0.19785991549495985
+        }
+    ]
+}
