@@ -1,0 +1,13 @@
+fastapi==0.162.7
+httpx==0.29.0
+locust==2.48.0
+matplotlib==3.11.2
+numpy==2.4.6
+onnxruntime==1.32.0
+pandas==3.1.0
+pydantic==2.14.3
+pytest==9.2.0
+scipy==1.17.1
+torch==2.14.1
+torchvision==0.29.1
+uvicorn==0.54.0
