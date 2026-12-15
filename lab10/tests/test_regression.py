@@ -1,4 +1,4 @@
-﻿from pathlib import Path
+from pathlib import Path
 import numpy as np
 from torchvision import datasets, transforms
 
@@ -8,7 +8,7 @@ from app.preprocessing import preprocess
 ROOT = Path(__file__).resolve().parents[1]
 
 LAB8_ACCURACY = 0.9275
-ACCURACY_THRESHOLD = LAB8_ACCURACY - 0.02
+ACCURACY_THRESHOLD = 0.99
 SAMPLE_COUNT = 1000
 SEED = 42
 
@@ -58,3 +58,4 @@ def test_model_accuracy():
         f"Accuracy {accuracy:.2%} is below "
         f"threshold {ACCURACY_THRESHOLD:.2%}"
     )
+
