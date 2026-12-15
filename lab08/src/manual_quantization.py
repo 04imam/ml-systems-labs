@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RESULTS = ROOT / "results"
 RESULTS.mkdir(exist_ok=True)
 
-checkpoint = ROOT.parent / "lab7" / "checkpoints" / "teacher.pt"
+checkpoint = ROOT.parent / "lab07" / "checkpoints" / "teacher.pt"
 
 state = torch.load(
     checkpoint,

@@ -14,7 +14,7 @@ SEED = 42
 
 
 def test_model_accuracy():
-    existing_data = ROOT.parent / "lab9" / "data"
+    existing_data = ROOT.parent / "lab09" / "data"
 
     data_path = (
         existing_data

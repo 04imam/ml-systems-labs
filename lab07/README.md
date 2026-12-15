@@ -8,7 +8,7 @@ Covers **all five graded tasks** from the supplied Lab 7 manual, as one experime
 ## Run (Windows PowerShell)
 
 ```powershell
-cd "$HOME\OneDrive\Desktop\ml-systems-labs\lab7"
+cd "$HOME\OneDrive\Desktop\ml-systems-labs\lab07"
 .\run_lab7.ps1
 ```
 

@@ -14,7 +14,7 @@ from torch.ao.quantization import get_default_qconfig_mapping
 from torch.ao.quantization.quantize_fx import prepare_fx, convert_fx
 
 ROOT = Path(__file__).resolve().parents[1]
-LAB7 = ROOT.parent / "lab7"
+LAB7 = ROOT.parent / "lab07"
 
 sys.path.insert(0, str(LAB7 / "src"))
 from run_lab7 import CNN, loaders, seed_everything

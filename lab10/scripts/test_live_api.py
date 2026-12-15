@@ -5,7 +5,7 @@ from torchvision import datasets, transforms
 BASE_URL = "http://127.0.0.1:8000"
 
 dataset = datasets.FashionMNIST(
-    root="../lab9/data",
+    root="../lab09/data",
     train=False,
     download=False,
     transform=transforms.ToTensor()

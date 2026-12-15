@@ -12,7 +12,7 @@ from torch import nn
 from torch.ao.quantization import quantize_dynamic
 
 ROOT = Path(__file__).resolve().parents[1]
-LAB7 = ROOT.parent / "lab7"
+LAB7 = ROOT.parent / "lab07"
 
 sys.path.insert(0, str(LAB7 / "src"))
 from run_lab7 import CNN, loaders, seed_everything

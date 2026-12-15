@@ -16,12 +16,12 @@ Student ID: 73947
 
 From the repository root:
 
-    python lab8/src/manual_quantization.py
-    python lab8/src/dynamic_quantization.py
-    python lab8/src/static_quantization.py
-    python lab8/src/onnx_export.py
-    python lab8/src/combined_optimization.py
-    python lab8/project/train_baseline.py
+    python lab08/src/manual_quantization.py
+    python lab08/src/dynamic_quantization.py
+    python lab08/src/static_quantization.py
+    python lab08/src/onnx_export.py
+    python lab08/src/combined_optimization.py
+    python lab08/project/train_baseline.py
 
 ## Requirements
 
