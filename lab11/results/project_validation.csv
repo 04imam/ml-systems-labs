@@ -1,0 +1,13 @@
+model,corruption,severity,accuracy_percent,samples
+Original,Clean,0.0,97.08333333333333,1200
+Original,Noise,0.05,81.5,1200
+Original,Noise,0.1,61.166666666666664,1200
+Original,Noise,0.2,31.083333333333332,1200
+Original,Blur,1.0,96.25,1200
+Original,Blur,2.0,88.5,1200
+Original,Brightness,0.5,93.0,1200
+Original,Brightness,0.75,96.25,1200
+Original,Brightness,1.25,96.58333333333333,1200
+Original,Brightness,1.5,94.91666666666667,1200
+Hardened,Clean,0.0,97.83333333333333,1200
+Hardened,Noise,0.2,55.25,1200

@@ -1,0 +1,13 @@
+corruption,severity,accuracy_percent,test_samples
+Gaussian noise,0.0,89.23,10000
+Gaussian noise,0.05,87.26,10000
+Gaussian noise,0.1,82.54,10000
+Gaussian noise,0.2,64.66,10000
+Blur,0.0,89.23,10000
+Blur,1.0,86.87,10000
+Blur,2.0,71.33,10000
+Brightness,0.5,86.49,10000
+Brightness,0.75,89.37,10000
+Brightness,1.0,89.23,10000
+Brightness,1.25,89.0,10000
+Brightness,1.5,88.76,10000

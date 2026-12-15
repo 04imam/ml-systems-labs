@@ -1,0 +1,11 @@
+model,epsilon,accuracy_percent,test_samples
+Original,0.0,89.23,10000
+Original,0.01,81.55,10000
+Original,0.02,72.06,10000
+Original,0.05,41.21,10000
+Original,0.1,16.58,10000
+Adversarially trained,0.0,89.89,10000
+Adversarially trained,0.01,86.64,10000
+Adversarially trained,0.02,83.1,10000
+Adversarially trained,0.05,69.94,10000
+Adversarially trained,0.1,43.24,10000
