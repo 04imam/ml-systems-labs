@@ -1,0 +1,18 @@
+[
+    {
+        "test": "Normal distribution",
+        "ks_statistic": 0.046,
+        "p_value": 0.24068202486600215,
+        "threshold": 0.01,
+        "drift_detected": false,
+        "status": "NORMAL"
+    },
+    {
+        "test": "Artificially shifted distribution",
+        "ks_statistic": 0.767,
+        "p_value": 1.0782457539376652e-289,
+        "threshold": 0.01,
+        "drift_detected": true,
+        "status": "ALERT"
+    }
+]

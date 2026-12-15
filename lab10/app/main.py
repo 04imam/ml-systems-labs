@@ -85,4 +85,9 @@ def predict(payload: PredictionRequest, request: Request):
         time.perf_counter() - start
     ) * 1000
 
+    from app.monitoring import log_prediction
+
+    log_prediction(payload.image, result)
+
     return result
+
